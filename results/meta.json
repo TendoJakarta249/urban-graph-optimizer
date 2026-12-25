@@ -1,0 +1,12 @@
+{
+  "num_nodes": 2482,
+  "num_edges": 12206,
+  "k_target": 8,
+  "candidate_pool": 173,
+  "apsp_seconds": 0.16483,
+  "optimization_seconds": 0.86399,
+  "bench_dijkstra_runs": 200,
+  "bench_cpp_seconds": 0.12765,
+  "total_seconds": 1.36515,
+  "checksum": 3511.15276
+}
